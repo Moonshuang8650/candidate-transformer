@@ -1,0 +1,17 @@
+{
+  "include_confidence": true,
+  "on_missing": "null",
+  "fields": [
+    { "path": "candidate_id" },
+    { "path": "full_name" },
+    { "path": "email",    "from": "emails[0]" },
+    { "path": "phone",    "from": "phones[0]" },
+    { "path": "headline" },
+    { "path": "city",     "from": "location.city" },
+    { "path": "country",  "from": "location.country" },
+    { "path": "linkedin", "from": "links.linkedin" },
+    { "path": "github",   "from": "links.github" },
+    { "path": "skills",   "from": "skills[].name" },
+    { "path": "overall_confidence" }
+  ]
+}

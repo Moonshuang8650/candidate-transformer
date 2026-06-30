@@ -1,0 +1,3 @@
+# Runtime: stdlib only — no external dependencies.
+# Test dependencies only:
+pytest>=7.0

@@ -1,0 +1,11 @@
+Candidate: Jane Doe
+Spoke with Jane on March 12. Strong systems background.
+Email: jane.doe@example.com
+Phone: +14155552671
+LinkedIn: https://linkedin.com/in/janedoe
+GitHub: https://github.com/janedoe
+
+Skills: Python, Go, Kubernetes, Docker, PostgreSQL
+
+Notes: 5+ years at Acme. Led the migration of their monolith to microservices.
+Very strong communicator. Recommended for senior IC or tech lead track.

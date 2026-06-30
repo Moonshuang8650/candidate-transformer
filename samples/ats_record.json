@@ -1,0 +1,19 @@
+{
+  "applicant_name": "Jane Doe",
+  "contact_email": "jane.doe@example.com",
+  "mobile": "+14155552671",
+  "current_title": "Senior Software Engineer",
+  "city": "San Francisco",
+  "country": "USA",
+  "linkedin_url": "https://linkedin.com/in/janedoe",
+  "github_url": "https://github.com/janedoe",
+  "skills": ["Python", "Go", "Kubernetes", "Docker", "PostgreSQL"],
+  "employer": "Acme Corp",
+  "role": "Staff Engineer",
+  "start_date": "2021-03",
+  "end_date": "Present",
+  "institution": "MIT",
+  "degree": "B.S.",
+  "field_of_study": "Computer Science",
+  "graduation_year": "2017"
+}

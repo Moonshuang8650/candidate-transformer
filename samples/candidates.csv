@@ -1,0 +1,3 @@
+name,email,phone,title,city,country,linkedin,github,skills,company,job title,start date,end date,school,degree,field,graduation year
+Jane Doe,jane.doe@example.com,+14155552671,Senior Software Engineer,San Francisco,USA,https://linkedin.com/in/janedoe,https://github.com/janedoe,"Python,Go,Kubernetes",Acme Corp,Staff Engineer,2021-03,Present,MIT,B.S.,Computer Science,2017
+John A. Smith,john.smith@example.com,+16505550199,Data Engineer,New York,USA,https://linkedin.com/in/johnsmith,,Python,DataCo,Data Engineer,2020-06,2023-01,Stanford,M.S.,Data Science,2019
